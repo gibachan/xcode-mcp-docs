@@ -40,6 +40,13 @@ final class VersionedDocumentTests: XCTestCase {
         let sorted = VersionedDocument.sortedByVersionDescending(documents)
         XCTAssertEqual(sorted.map(\.version), ["27.2", "27.0"])
     }
+
+    func testSortsReleaseBeforeBetaOfSameVersion() {
+        let documents = ["xcode-27.2-beta-mcp-tools.html", "xcode-27.2-mcp-tools.html"]
+            .compactMap(VersionedDocument.init(fileName:))
+        let sorted = VersionedDocument.sortedByVersionDescending(documents)
+        XCTAssertEqual(sorted.map(\.fileName), ["xcode-27.2-mcp-tools.html", "xcode-27.2-beta-mcp-tools.html"])
+    }
 }
 
 final class IndexRendererTests: XCTestCase {

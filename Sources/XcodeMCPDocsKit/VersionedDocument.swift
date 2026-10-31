@@ -28,8 +28,12 @@ public struct VersionedDocument: Equatable {
     }
 
     /// Newest version first, comparing dotted components numerically (`27.2` before `26.6`).
+    /// For the same version, the release comes before its beta.
     public static func sortedByVersionDescending(_ documents: [VersionedDocument]) -> [VersionedDocument] {
-        documents.sorted { isNewer($0.version, than: $1.version) }
+        documents.sorted {
+            if $0.version != $1.version { return isNewer($0.version, than: $1.version) }
+            return !$0.isBeta && $1.isBeta
+        }
     }
 
     private static func isNewer(_ lhs: String, than rhs: String) -> Bool {

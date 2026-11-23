@@ -14,6 +14,16 @@ Generated documentation for each Xcode version's MCP server tools is published a
 over every version generated so far. It's rebuilt automatically from `Documentations/` on every
 push to `main` (see `.github/workflows/pages.yml`).
 
+### Documented Xcode versions
+
+| Xcode | Build | MCP server | Tools | Docs |
+| --- | --- | --- | --- | --- |
+| 27.2 | 27B51 | xcode-tools 25464 | 54 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.2-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.2-mcp-tools.html) |
+| 27.2 (Beta) | 27B5028e | xcode-tools 25447.1 | 53 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.2-beta-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.2-beta-mcp-tools.html) |
+| 27.1 | 27A9274 | xcode-tools 25320 | 53 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.1-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.1-mcp-tools.html) |
+| 27.0 | 27A266 | xcode-tools 25317 | 53 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.0-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.0-mcp-tools.html) |
+| 26.6 | 17F112 | xcode-tools 24952 | 20 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-26.6-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-26.6-mcp-tools.html) |
+
 ## Usage
 
 ```sh

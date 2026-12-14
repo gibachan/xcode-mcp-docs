@@ -8549,13 +8549,13 @@ Swiftに関する注記: Swiftソースに対するファイル単位のコン�
 <td class="name" style="padding-left: 12px"><code>stringSetTranslation</code></td>
 <td class="type"><code>array&lt;string&gt;</code></td>
 <td class="required"></td>
-<td class="desc-cell">文字列セット用の翻訳済みの値の配列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">文字列セット用の翻訳済みの値の配列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 12px"><code>templateTranslation</code></td>
 <td class="type"><code>object</code></td>
 <td class="required"></td>
-<td class="desc-cell">文字列を複数形でバリエーション化する、または既に複数形バリエーションを持つ文字列を翻訳するための、テンプレート+置換による翻訳。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">文字列を複数形でバリエーション化する、または既に複数形バリエーションを持つ文字列を翻訳するための、テンプレート+置換による翻訳。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 30px"><code>substitutions</code></td>
@@ -8585,37 +8585,37 @@ Swiftに関する注記: Swiftソースに対するファイル単位のコン�
 <td class="name" style="padding-left: 48px"><code>variants</code></td>
 <td class="type"><code>object</code></td>
 <td class="required">必須</td>
-<td class="desc-cell">バリエーションのパスを翻訳済みの値に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">バリエーションのパスを翻訳済みの値に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 30px"><code>template</code></td>
 <td class="type"><code>string</code></td>
 <td class="required">必須</td>
-<td class="desc-cell">置換参照を含むテンプレート文字列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">置換参照を含むテンプレート文字列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 12px"><code>translation</code></td>
 <td class="type"><code>string</code></td>
 <td class="required"></td>
-<td class="desc-cell">バリエーションを持たない文字列に対する、単純な文字列翻訳。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)。詳細は `xcode-integration:translation` スキルを参照してください</td>
+<td class="desc-cell">バリエーションを持たない文字列に対する、単純な文字列翻訳。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)。詳細は `xcode-integration:translation` スキルを参照してください</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 12px"><code>variationTranslation</code></td>
 <td class="type"><code>object</code></td>
 <td class="required"></td>
-<td class="desc-cell">トップレベルで複数形、デバイス、幅のバリエーションを持つ文字列用の、バリエーション構造。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">トップレベルで複数形、デバイス、幅のバリエーションを持つ文字列用の、バリエーション構造。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 30px"><code>topLevelVariation</code></td>
 <td class="type"><code>object</code></td>
 <td class="required">必須</td>
-<td class="desc-cell">バリエーションのパスをテンプレート文字列または翻訳に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">バリエーションのパスをテンプレート文字列または翻訳に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 30px"><code>substitutions</code></td>
 <td class="type"><code>array&lt;object&gt;</code></td>
 <td class="required"></td>
-<td class="desc-cell">置換を参照するテンプレート用の、任意の置換定義の配列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">置換を参照するテンプレート用の、任意の置換定義の配列。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 48px"><code>argNum</code></td>
@@ -8639,7 +8639,7 @@ Swiftに関する注記: Swiftソースに対するファイル単位のコン�
 <td class="name" style="padding-left: 48px"><code>variants</code></td>
 <td class="type"><code>object</code></td>
 <td class="required">必須</td>
-<td class="desc-cell">バリエーションのパスを翻訳済みの値に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は „...“)</td>
+<td class="desc-cell">バリエーションのパスを翻訳済みの値に対応付ける辞書。対象言語として文字組版上正しい引用符を優先してください(例: ドイツ語では „...“、フランス語では «...»)。カーリークォートはすべてエスケープする必要があります(例: ドイツ語の „...“ は \u201E...\u201C)</td>
 </tr>
 <tr>
 <td class="name" style="padding-left: 12px"><code>workspaceIdentifier</code></td>

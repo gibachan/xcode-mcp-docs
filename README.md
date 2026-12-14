@@ -18,6 +18,7 @@ push to `main` (see `.github/workflows/pages.yml`).
 
 | Xcode | Build | MCP server | Tools | Docs |
 | --- | --- | --- | --- | --- |
+| 27.3 | 27C46 | xcode-tools 25540 | 51 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.3-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.3-mcp-tools.html) |
 | 27.2 | 27B51 | xcode-tools 25464 | 54 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.2-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.2-mcp-tools.html) |
 | 27.2 (Beta) | 27B5028e | xcode-tools 25447.1 | 53 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.2-beta-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.2-beta-mcp-tools.html) |
 | 27.1 | 27A9274 | xcode-tools 25320 | 53 | [English](https://gibachan.github.io/xcode-mcp-docs/xcode-27.1-mcp-tools.html) / [日本語](https://gibachan.github.io/xcode-mcp-docs/ja/xcode-27.1-mcp-tools.html) |

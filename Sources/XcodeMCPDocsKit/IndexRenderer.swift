@@ -164,9 +164,39 @@ private extension IndexRenderer {
       frame.src = anchor ? `${file}#${anchor}` : file;
     }
 
-    select.addEventListener('change', loadFrame);
-    if (lang) lang.addEventListener('change', loadFrame);
+    // `?v=27.3` / `?v=27.2-beta` picks a version and `?lang=ja` a language, so a specific
+    // page can be linked to; unknown values are ignored and the defaults stay selected.
+    const versionPrefix = 'xcode-';
+    const versionSuffix = '-mcp-tools.html';
+
+    function applyQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const version = params.get('v');
+      if (version) {
+        const file = `${versionPrefix}${version}${versionSuffix}`;
+        if ([...select.options].some(o => o.value === file)) select.value = file;
+      }
+      const language = params.get('lang');
+      if (lang && language && [...lang.options].some(o => o.value === language)) lang.value = language;
+    }
+
+    // Keeps the address bar in sync with the menus, so the current page can be shared as is.
+    function updateQuery() {
+      const params = new URLSearchParams(window.location.search);
+      params.set('v', select.value.slice(versionPrefix.length, -versionSuffix.length));
+      if (lang) params.set('lang', lang.value);
+      history.replaceState(null, '', `?${params}${window.location.hash}`);
+    }
+
+    function onMenuChange() {
+      updateQuery();
+      loadFrame();
+    }
+
+    select.addEventListener('change', onMenuChange);
+    if (lang) lang.addEventListener('change', onMenuChange);
     window.addEventListener('hashchange', loadFrame);
+    applyQuery();
     loadFrame();
     """
 }

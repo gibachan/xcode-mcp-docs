@@ -92,4 +92,19 @@ final class IndexRendererTests: XCTestCase {
         XCTAssertTrue(html.contains(#"<option value="xcode-27.0-mcp-tools.html" selected data-ja="1">Xcode 27.0</option>"#))
         XCTAssertTrue(html.contains(#"<option value="xcode-26.6-mcp-tools.html">Xcode 26.6</option>"#))
     }
+
+    // MARK: - Query parameters
+
+    func testScriptSelectsVersionAndLanguageFromQuery() {
+        let documents = [VersionedDocument(fileName: "xcode-27.0-mcp-tools.html")!]
+        let html = IndexRenderer().render(documents, availableInJapanese: ["xcode-27.0-mcp-tools.html"])
+
+        XCTAssertTrue(html.contains("params.get('v')"))
+        XCTAssertTrue(html.contains("params.get('lang')"))
+        // `?v=<version>` is turned back into a file name with this prefix/suffix, so it must
+        // match the file names VersionedDocument accepts.
+        XCTAssertTrue(html.contains("const versionPrefix = 'xcode-';"))
+        XCTAssertTrue(html.contains("const versionSuffix = '-mcp-tools.html';"))
+        XCTAssertNotNil(VersionedDocument(fileName: "xcode-" + "27.2-beta" + "-mcp-tools.html"))
+    }
 }
